@@ -19,4 +19,4 @@ Everything is in `index.html`:
 ## Important Notice
 It may cause problems on iOS.
 ## Link
-https://ishtiaqur.github.io/two-cats-one-song/ 
+https://ishtiaqur.github.io/Two-Cute-Cat/
